@@ -4,7 +4,7 @@ variable "env" {
 
 variable "vpc_name" {
     type = string
-    default = "terraform-vpc-rodrigo"
+    default = "terraform-vpc-rodrigo.martins"
 }
 
 variable "pub_subnet_1a_name" {
